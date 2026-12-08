@@ -1,0 +1,43 @@
+# Compiled Java bytecode and build output
+*.class
+out/
+bin/
+build/
+target/
+
+# Java archives and crash logs
+*.jar
+*.war
+*.ear
+hs_err_pid*.log
+replay_pid*.log
+
+# IDE configuration and temporary files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+
+# OS generated files
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs, temporary files, and sample runtime baselines/reports
+*.log
+*.tmp
+*.tgb
+traceguard-report-*.txt
+traceguard-report-*.csv
+reports/
+
+# Local environment overrides
+.env
+.env.*
